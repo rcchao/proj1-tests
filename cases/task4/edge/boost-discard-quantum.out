@@ -1,0 +1,19 @@
+0,RUNNING,process=P1,queue=0,remaining-cpu=8,remaining-quantum=2
+2,PREEMPTED,process=P1,queue=0,remaining-quantum=0,reason=quantum
+2,RUNNING,process=P1,queue=1,remaining-cpu=6,remaining-quantum=4
+3,PREEMPTED,process=P1,queue=1,remaining-quantum=3,reason=priority
+3,RUNNING,process=P2,queue=0,remaining-cpu=3,remaining-quantum=2
+5,PREEMPTED,process=P2,queue=0,remaining-quantum=0,reason=quantum
+5,BOOST
+5,RUNNING,process=P1,queue=0,remaining-cpu=5,remaining-quantum=2
+7,PREEMPTED,process=P1,queue=0,remaining-quantum=0,reason=quantum
+7,RUNNING,process=P2,queue=0,remaining-cpu=1,remaining-quantum=2
+8,FINISHED,process=P2
+8,RUNNING,process=P1,queue=1,remaining-cpu=3,remaining-quantum=4
+10,BOOST
+10,PREEMPTED,process=P1,queue=1,remaining-quantum=2,reason=boosting
+10,RUNNING,process=P1,queue=0,remaining-cpu=1,remaining-quantum=2
+11,FINISHED,process=P1
+Average turnaround time 8
+Average waiting time 3
+Maximum waiting time 3

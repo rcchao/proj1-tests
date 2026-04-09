@@ -1,0 +1,11 @@
+0,RUNNING,process=A,queue=0,remaining-cpu=2,remaining-quantum=2
+2,FINISHED,process=A
+2,RUNNING,process=AA,queue=0,remaining-cpu=3,remaining-quantum=2
+4,PREEMPTED,process=AA,queue=0,remaining-quantum=0,reason=quantum
+4,RUNNING,process=B,queue=0,remaining-cpu=1,remaining-quantum=2
+5,FINISHED,process=B
+5,RUNNING,process=AA,queue=0,remaining-cpu=1,remaining-quantum=2
+6,FINISHED,process=AA
+Average turnaround time 5
+Average waiting time 3
+Maximum waiting time 4

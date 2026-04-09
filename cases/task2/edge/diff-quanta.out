@@ -1,0 +1,11 @@
+0,RUNNING,process=P1,queue=0,remaining-cpu=10,remaining-quantum=1
+1,PREEMPTED,process=P1,queue=0,remaining-quantum=0,reason=quantum
+1,RUNNING,process=P1,queue=1,remaining-cpu=9,remaining-quantum=3
+4,PREEMPTED,process=P1,queue=1,remaining-quantum=0,reason=quantum
+4,RUNNING,process=P1,queue=2,remaining-cpu=6,remaining-quantum=5
+9,PREEMPTED,process=P1,queue=2,remaining-quantum=0,reason=quantum
+9,RUNNING,process=P1,queue=2,remaining-cpu=1,remaining-quantum=5
+10,FINISHED,process=P1
+Average turnaround time 10
+Average waiting time 0
+Maximum waiting time 0

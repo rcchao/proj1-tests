@@ -1,0 +1,14 @@
+0,RUNNING,process=P1,queue=0,remaining-cpu=1,remaining-quantum=2
+1,BLOCKED,process=P1
+1,RUNNING,process=P2,queue=0,remaining-cpu=4,remaining-quantum=2
+3,PREEMPTED,process=P2,queue=0,remaining-quantum=0,reason=quantum
+3,UNBLOCKED,queue=0,processes=P1
+3,RUNNING,process=P1,queue=0,remaining-cpu=1,remaining-quantum=2
+4,FINISHED,process=P1
+4,RUNNING,process=P3,queue=0,remaining-cpu=1,remaining-quantum=2
+5,FINISHED,process=P3
+5,RUNNING,process=P2,queue=1,remaining-cpu=2,remaining-quantum=4
+7,FINISHED,process=P2
+Average turnaround time 5
+Average waiting time 2
+Maximum waiting time 3
